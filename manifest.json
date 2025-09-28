@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Auto Submitter",
+  "version": "1.0",
+  "description": "URLのパラメータからGeminiのプロンプトにテキストを自動入力し送信します。",
+  "permissions": ["scripting"],
+  "host_permissions": ["*://gemini.google.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
